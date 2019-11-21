@@ -7,3 +7,7 @@
 - git clone
 - npm install
 - npm start
+
+# トラブルシューティング
+
+`npm start` でESLintのエラーが出たら、 nodeのversionを上げるとうまくいく場合がある。
