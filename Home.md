@@ -7,6 +7,7 @@
 - git clone
 - npm install
 - npm start
+- http://localhost:8080/ で表示される
 
 # トラブルシューティング
 
